@@ -1,0 +1,27 @@
+{
+  "slug": "human-ai-co-adaptation",
+  "title": "Human–AI Co-Adaptation",
+  "subtitle": "Cognitive Autonomy, Psychological Well-Being, and Protective AI",
+  "name": "Human–AI Co-Adaptation: Cognitive Autonomy, Psychological Well-Being, and Protective AI",
+  "year": 2027,
+  "isbn": "978-3-032-49486-3",
+  "ebook": "978-3-032-49487-0",
+  "doi": "",
+  "publisher": "Springer",
+  "series": "SpringerBriefs in Human-Computer Interaction",
+  "status": "Forthcoming",
+  "due": "28 February 2027",
+  "kind": "Monograph",
+  "people": [
+    "Kim Phuc Tran"
+  ],
+  "role": "Author",
+  "url": "https://link.springer.com/book/9783032494863",
+  "question": "What can a trainee diagnose after AI support ends?",
+  "topic": "Assistance and retention",
+  "description": "A technician practises one four-way diagnosis per day. Direct advice and guided attempts can both help today. Compare the four schedules after a break and on unfamiliar equipment.",
+  "study": "Compare the two mixed schedules. Both have the same number of guided days. Why does their order matter when knowledge decays?",
+  "lab_id": "01",
+  "repository": "https://github.com/kimphuctran/human-ai-co-adaptation",
+  "lab_url": "https://kimphuctran.github.io/human-ai-co-adaptation/"
+}
