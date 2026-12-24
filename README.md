@@ -1,5 +1,7 @@
 # Human–AI Co-Adaptation: Cognitive Autonomy, Psychological Well-Being, and Protective AI
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 Author · Kim Phuc Tran  
 Springer · Forthcoming 28 February 2027 · SpringerBriefs in Human-Computer Interaction
 
