@@ -83,6 +83,15 @@ nav .actions{gap:10px 16px}
 .rhead select{width:auto;text-overflow:ellipsis}
 @media(max-width:735px){nav .actions{width:100%;gap:8px 13px}#language{margin-left:auto}}
 @media(max-width:520px){.bar{grid-template-columns:1fr max-content;gap:6px 10px}.bar .track{grid-row:2;grid-column:1/-1}.bar .val{grid-column:2;grid-row:1}.rhead select{width:100%}.rhead select,.panel button{white-space:normal}}
+
+.aims{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:22px;border-block:1px solid var(--line);margin:0 0 20px;padding:14px 0;font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.aims>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.aims dt{font-weight:700;color:var(--acc);margin-bottom:4px}
+.aims dd{margin:0}
+.aims details{background:none;border:0;box-shadow:none;padding:0;margin:6px 0 0;overflow:visible}
+.aims summary{font-size:14px;font-weight:600;color:var(--acc);padding:3px 0;cursor:pointer}
+.aims p{margin-top:5px}
+@media(max-width:800px){.aims{grid-template-columns:1fr;gap:10px;padding:12px 0;margin-bottom:14px}.aims>div+div{padding:0;border:0}.aims dt{margin:0 5px 0 0}.aims dt,.aims dd{display:inline}.aims details{margin-top:3px}}
 </style>
 </head>
 <body>
@@ -98,6 +107,12 @@ nav .actions{gap:10px 16px}
 </div></header>
 <main class="wrap">
 <p class="intro">A technician practises one four-way diagnosis per day. Direct advice and guided attempts can both help today. Compare the four schedules after a break and on unfamiliar equipment.</p>
+<dl class="aims">
+<div><dt>Learning objective</dt> <dd>Distinguish accuracy with AI support from the ability to diagnose independently after a break.</dd></div>
+<div><dt>First comparison</dt> <dd>Use 24 practice days and 7 extra days off. Compare Direct and Guided during practice, then after the break.
+<details class="solution"><summary>Check your result</summary><p>Direct leads during practice (86.43% vs 84.69%). After the break, Guided leads (76.54% vs 54.10%).</p></details></dd></div>
+<div><dt>Why it matters</dt> <dd>If trainees will work alone, a delayed test can change which training schedule you choose.</dd></div>
+</dl>
 <div class="grid"><aside><div class="panel"><div class="line"><h2>Experiment</h2><button id="reset">Reset</button></div><div id="inputs"></div></div>
 <div class="prompt"><div class="kicker">Try this</div><p>Compare the two mixed schedules. Both have the same number of guided days. Why does their order matter when knowledge decays?</p></div></aside>
 <div>
@@ -116,6 +131,14 @@ const slug='human-ai-co-adaptation', model={"axes":[["cases","Practice days",[4,
 
 // All translations are local so the saved HTML also works offline.
 const strings={
+  "Learning objective": ["Objectif pédagogique","Mục tiêu học tập","Leerdoel"],
+  "First comparison": ["Première comparaison","So sánh đầu tiên","Eerste vergelijking"],
+  "Why it matters": ["Enjeu pratique","Ý nghĩa thực tiễn","Waarom dit telt"],
+  "Check your result": ["Vérifier le résultat","Đối chiếu kết quả","Controleer je uitkomst"],
+  "Distinguish accuracy with AI support from the ability to diagnose independently after a break.": ["Distinguer la réussite avec l’aide de l’IA de la capacité à diagnostiquer seul après une pause.","Phân biệt độ chính xác khi có AI hỗ trợ với khả năng tự chẩn đoán sau một thời gian nghỉ.","Onderscheid de nauwkeurigheid met AI-hulp van het vermogen om na een pauze zelfstandig een diagnose te stellen."],
+  "Use 24 practice days and 7 extra days off. Compare Direct and Guided during practice, then after the break.": ["Fixez 24 jours de pratique et 7 jours de pause supplémentaires. Comparez le conseil direct et la pratique guidée pendant les exercices, puis après la pause.","Chọn 24 ngày luyện tập và 7 ngày nghỉ thêm. So sánh hai cách học “Trực tiếp” và “Có hướng dẫn” khi luyện tập và sau kỳ nghỉ.","Kies 24 oefendagen en 7 extra rustdagen. Vergelijk Direct en Begeleid tijdens het oefenen en na de pauze."],
+  "If trainees will work alone, a delayed test can change which training schedule you choose.": ["Si les techniciens doivent travailler seuls, un test différé peut changer le choix du programme de formation.","Nếu kỹ thuật viên sẽ làm việc độc lập, kết quả kiểm tra sau kỳ nghỉ có thể thay đổi cách bạn chọn lịch đào tạo.","Als cursisten later alleen werken, kan een toets na een pauze de keuze van het oefenschema veranderen."],
+  "Direct leads during practice (86.43% vs 84.69%). After the break, Guided leads (76.54% vs 54.10%).": ["Le conseil direct arrive en tête pendant la pratique (86,43 % contre 84,69 %). Après la pause, la pratique guidée passe devant (76,54 % contre 54,10 %).","Khi luyện tập, nhóm Trực tiếp đạt 86,43%, cao hơn nhóm Có hướng dẫn (84,69%). Sau kỳ nghỉ, nhóm Có hướng dẫn dẫn đầu với 76,54% so với 54,10%.","Direct scoort hoger tijdens het oefenen (86,43% tegen 84,69%). Na de pauze scoort Begeleid hoger (76,54% tegen 54,10%)."],
   "Language": ["Langue","Ngôn ngữ","Taal"],
   "All books": ["Tous les livres","Tất cả sách","Alle boeken"],
   "Editor": ["Sous la direction de","Chủ biên","Redacteur"],
