@@ -32,6 +32,11 @@ Open `index.html` to use the experiment offline. Select **Pin comparison**, move
 
 To recompute all available settings and rebuild `index.html`, run `python tools/build.py` from the repository root. The build reads the [book record](book.json) and runs `lab.py` for each setting.
 
+## Project history
+
+The question of what students can still do on their own after guided practice grew out of my teaching in 2016–2023. In 2026–2027 I developed and shared this simulation to let readers compare how different ways of helping a trainee affect performance after a break.  
+— Kim Phuc Tran
+
 ## Book record
 
 Print ISBN 978-3-032-49486-3 · eBook ISBN 978-3-032-49487-0
