@@ -31,7 +31,9 @@ h1{font:normal clamp(33px,3.55vw,52px)/1.07 Georgia,'Times New Roman',serif;lett
 .book a{display:block;font:normal 20px/1.25 Georgia,serif;margin:7px 0 9px}
 .book p{font-size:13px;color:#d4e5e9}
 .book .kicker{color:var(--gold);letter-spacing:1.1px}
-.intro{font-size:17px;color:#324d56;padding:20px 0 21px;max-width:970px}
+.intro{font-size:16px;color:#324d56;padding:16px 0;max-width:1060px}
+.intro strong{font-size:14px;color:var(--acc);margin-right:5px}
+.intro .purpose{color:var(--ink);font-weight:550}
 .grid{display:grid;grid-template-columns:325px minmax(0,1fr);align-items:start;gap:22px}
 .panel,details{border:1px solid var(--line);border-radius:11px;background:#fff}
 .panel{padding:21px 23px}
@@ -106,7 +108,7 @@ nav .actions{gap:10px 16px}
 <div class="book"><div class="kicker">Springer · Forthcoming 28 February 2027</div><a lang="en" href="https://link.springer.com/book/9783032494863">Human–AI Co-Adaptation: Cognitive Autonomy, Psychological Well-Being, and Protective AI ↗</a><p>Author · Kim Phuc Tran</p></div></div>
 </div></header>
 <main class="wrap">
-<p class="intro">A technician practises one four-way diagnosis per day. Direct advice and guided attempts can both help today. Compare the four schedules after a break and on unfamiliar equipment.</p>
+<p class="intro"><strong>Purpose</strong> <span class="purpose">Choose how much help to give a technician during training.</span> A technician practises one four-way diagnosis per day. Direct advice and guided attempts can both help today. Compare the four schedules after a break and on unfamiliar equipment.</p>
 <dl class="aims">
 <div><dt>Learning objective</dt> <dd>Distinguish accuracy with AI support from the ability to diagnose independently after a break.</dd></div>
 <div><dt>First comparison</dt> <dd>Use 24 practice days and 7 extra days off. Compare Direct and Guided during practice, then after the break.
@@ -131,6 +133,8 @@ const slug='human-ai-co-adaptation', model={"axes":[["cases","Practice days",[4,
 
 // All translations are local so the saved HTML also works offline.
 const strings={
+  "Purpose": ["But de l’expérience","Mục đích","Doel van de proef"],
+  "Choose how much help to give a technician during training.": ["Choisir le niveau d’aide à fournir au technicien pendant sa formation.","Chọn mức hỗ trợ phù hợp cho kỹ thuật viên trong quá trình đào tạo.","Kies hoeveel hulp een technicus tijdens de opleiding krijgt."],
   "Learning objective": ["Objectif pédagogique","Mục tiêu học tập","Leerdoel"],
   "First comparison": ["Première comparaison","So sánh đầu tiên","Eerste vergelijking"],
   "Why it matters": ["Enjeu pratique","Ý nghĩa thực tiễn","Waarom dit telt"],
